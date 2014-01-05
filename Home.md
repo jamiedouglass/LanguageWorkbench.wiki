@@ -1,3 +1,6 @@
-Welcome to the LanguageOfLanguages wiki!
+Welcome to the Language of Languages (LoLs) wiki!
 
-* (Language of Languages Kernel Development)
+* [LoLs Kernel Development](Language of Languages Kernel Development)
+* [LoLs Tool and Plugin Projects]
+* [LoLs Language Development Projects]
+* [Application Projects with LoLs]

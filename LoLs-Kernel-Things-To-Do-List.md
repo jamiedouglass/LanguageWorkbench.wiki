@@ -29,7 +29,7 @@ Tasks Started
 
 Completed Tasks
 ---------------
-- [ ] Start wiki for project in GitHub (jrd 1/4/14)
+* Start wiki for project in GitHub (jrd 1/4/14)
 * Support LET generation: A = 'aa':a 'bb':b -> Le("A concept",a,b) where a,b are the first and second children. (jrd 12/23/13)
 * Add tooltips for "expand" '+' and "collapse" '-' to view buttons. (jrd 12/23/13)
 * Add tooltips to project and view title line buttons (jrd 12/23/13)

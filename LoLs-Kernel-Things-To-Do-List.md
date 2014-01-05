@@ -4,7 +4,7 @@ To Be Done
 ----------
 * Update README.md to describe project
 * Create some initial Unit tests with yahoo jasmine
-* Implement story [LoLs Kernel Refresh View](LoLs Kernel Refresh View Refresh View Story)
+* Implement story [LoLs Kernel Refresh View](LoLs Kernel Refresh View Story)
 * Implement story [LoLs Kernel Add View to Project](LoLs Kernel Add View to Project Story)
 * Implement story [LoLs Kernel Remove View from Project](LoLs Kernel Remove View from Project Story)
 * Implement story [LoLs Kernel Changing the Language in a View Selection Story](LoLs Kernel Changing the Language in a View Selection Story)

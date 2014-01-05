@@ -4,13 +4,13 @@ To Be Done
 ----------
 * Update README.md to describe project
 * Create some initial Unit tests with yahoo jasmine
-* Implement story Refresh View
-* Implement story Add View to Project
-* Implement story Remove View from Project
-* Implement story Changing the Language in a View Selection
-* Implement story Add or Remove Language
-* Implement story Federated Login
-* Implement story Open and Save Projects
+* Implement story [LoLs Kernel Refresh View](LoLs Kernel Refresh View Refresh View Story)
+* Implement story [LoLs Kernel Add View to Project](LoLs Kernel Add View to Project Story)
+* Implement story [LoLs Kernel Remove View from Project](LoLs Kernel Remove View from Project Story)
+* Implement story [LoLs Kernel Changing the Language in a View Selection Story](LoLs Kernel Changing the Language in a View Selection Story)
+* Implement story [LoLs Kernel Add or Remove Language](LoLs Kernel Add or Remove Language Story)
+* Implement story [LoLs Kernel Federated Login](LoLs Kernel Federated Login Story)
+* Implement story [LoLs Kernel Open and Save Projects Story](LoLs Kernel Open and Save Projects Story)
 * Replace Packrat with Shortcut Parser.
 * Bootstrap CAT (CFG+ support) from OMeta (PEG support) grammar.
 * Ask user whether to save or abandon project changes before leaving project: closing browser window, signing out, opening a different project.

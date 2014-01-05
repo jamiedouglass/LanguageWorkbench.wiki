@@ -4,6 +4,7 @@ decided to be a long term user of the site, she wishes to create a user account.
 The link takes her to a new web page which offers her the following choices:
 * sign in using one of the listed icons to authenticate her as a user. 
 * cancel the sign in process
+
 Nell selects the Google Account icon. Here she would be able to create a new Google 
 Account if she needed it. Because she already has a Google Account, she enters her 
 user ID and password. The Google Service handles the authentication including user ID

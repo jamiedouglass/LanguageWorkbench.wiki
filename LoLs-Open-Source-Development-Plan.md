@@ -16,7 +16,6 @@ This area contains projects illustrating how LoLs is used. The users in this gro
 * Secure C Code Patterns
 * Field Programmable Gate Array Design
 * Robotics
-* To Be Defined
 
 ### Languages
 This area contains projects to define languages for use in LoLs. Languages are any technical notation for which a syntax grammar can be defined. This user group includes the following:

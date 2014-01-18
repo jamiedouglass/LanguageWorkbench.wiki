@@ -9,6 +9,7 @@ LoLs development consists of four parallel development areas. Each area targets 
 This area contains projects illustrating how LoLs is used. The users in this group span many professions including software developers, modelers, scientists and engineers. They use the predefined languages in LoLs to accomplish tasks such as translating between languages or integrating multi-languages.
 
 **Projects**
+* Application Software Migration and Modernization
 * Model Synchronization
 * Cyber-Physical System Design with Bond Graphs Application Migration
 * Cloud Agnostic Infrastructure Design

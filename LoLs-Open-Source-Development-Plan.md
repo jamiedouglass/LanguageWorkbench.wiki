@@ -44,8 +44,8 @@ This area contains projects to create development tools and add-ons for LoLs. Th
 * Language Refactory Browser 
 * Language Change Browser
 
-### Language of Languages Kernel
-This area contains projects for developing the LoLs Language Workbench. Collectively these projects create the fundemental language workbench kernel. These include things such as the following:
+### Language of Languages Bootstrap
+This area contains projects for developing the LoLs Language Workbench. Collectively these projects create the initial language workbench Bootstrap. These include things such as the following:
 
 * Language Element Tree basic data structures to support Languages, Concepts, Definitions, Context, Representation Patterns and user expressions
 * Concept support for basic media forms such as text, graphics, diagrams, charts, etc.

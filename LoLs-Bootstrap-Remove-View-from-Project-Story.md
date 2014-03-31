@@ -1,0 +1,1 @@
+On the LoLs Workbench, Joe sees an icon which looks like an 'X' located on the title line for each view. When Joe hovers over the icon, an tips pops up saying "remove view". By clicking the icon (which is a button) the current view is removed from the project. 

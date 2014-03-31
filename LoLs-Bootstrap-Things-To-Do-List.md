@@ -6,7 +6,7 @@ To Be Done
 * Create some initial Unit tests with yahoo jasmine
 * Implement story [[LoLs Bootstrap Refresh View|LoLs Bootstrap Refresh View Story]]
 * Implement story [[LoLs Bootstrap Add View to Project|LoLs Bootstrap Add View to Project Story]]
-* Implement story [[LoLs Bootstrap Remove View from Project|LoLs Kernel Remove View from Project Story]]
+* Implement story [[LoLs Bootstrap Remove View from Project|LoLs Bootstrap Remove View from Project Story]]
 * Implement story [[LoLs Bootstrap Changing the Language in a View Selection Story|LoLs Bootstrap Changing the Language in a View Selection Story]]
 * Implement story [[LoLs Bootstrap Add or Remove Language|LoLs Bootstrap Add or Remove Language Story]]
 * Implement story [[LoLs Bootstrap Federated Login|LoLs Bootstrap Federated Login Story]]

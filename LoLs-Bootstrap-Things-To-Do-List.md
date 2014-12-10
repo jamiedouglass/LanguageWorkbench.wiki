@@ -13,7 +13,6 @@ To Be Done
 * Implement story [[LoLs Bootstrap Open and Save Projects Story|LoLs Bootstrap Open and Save Projects Story]]
 * Replace Packrat with Shortcut Parser.
 * Bootstrap CAT (CFG+ support) from OMeta (PEG support) grammar.
-* Ask user whether to save or abandon project changes before leaving project: closing browser window, signing out, opening a different project.
 * Set/Change view attributes: edit/read-only, line numbers, frame height etc.
 * Adjust a views height by dragging the bottom edge of the view frame.
 * Create "Getting Started" as loadable project with User Documentation.
@@ -34,7 +33,8 @@ Completed Tasks
 * Add tooltips for "expand" '+' and "collapse" '-' to view buttons. (jrd 12/23/13)
 * Add tooltips to project and view title line buttons (jrd 12/23/13)
 * Add tooltip to +Language button (jrd 12/23/13)
-  
+* Ask user whether to abandon project changes before leaving project: closing browser window, signing out, opening a different project. (ap 2014)
+
 Note
 ----
 * Use [Coding Style Guidelines from googlecode.com](https://code.google.com/p/google-styleguide/) specifically:

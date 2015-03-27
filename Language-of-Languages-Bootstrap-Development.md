@@ -33,7 +33,7 @@ Completed Tasks
 * Implement story [[LoLs Bootstrap Refresh View|LoLs Bootstrap Refresh View Story]] (jrd)
 * Implement story [[LoLs Bootstrap Add View to Project|LoLs Bootstrap Add View to Project Story]] (jrd)
 * Implement story [[LoLs Bootstrap Remove View from Project|LoLs Bootstrap Remove View from Project Story]] (jrd)
-* Implement story [[LoLs Bootstrap Changing the Language in a View Selection Story|LoLs Bootstrap Changing the Language in a View Selection Story]] (jrd)
+* Implement story [[LoLs Bootstrap Changing the Language in a View Story|LoLs Bootstrap Changing the Language in a View Story]] (jrd)
 * Implement story [[LoLs Bootstrap Add or Remove Language|LoLs Bootstrap Add or Remove Language Story]] (jrd)
 * Implement story [[LoLs Bootstrap Open and Save Projects Story|LoLs Bootstrap Open and Save Projects Story]] (jrd)
 * Set/Change view attributes: edit/read-only, line numbers, frame height etc. (jrd)

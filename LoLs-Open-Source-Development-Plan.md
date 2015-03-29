@@ -1,4 +1,4 @@
-Language of Languages (LoLs) is a Language Workbench for integrating languages with different notations. The open source development leverages OMeta/JS to bootstrap the initial release of the LoLs Workbench. Currently, a seed release marked "Under Construction" is available. Most of the workbench features are yet to be implemented. Development is driving toward a workbench supporting textual languages and just enough functionality to develop future releases.
+Language of Languages (LoLs) is a Language Workbench for integrating languages with different notations. The open source development leverages OMeta/JS to bootstrap the initial release of the LoLs Workbench. Currently, a seed release is available. Most of the workbench features are yet to be implemented. We have a minimal working language workbench. This version supports textual languages and enough functionality to develop future releases.
 
 We are creating a Software as a Service Language Workbench which operates only on the client side. Nothing to download or install. All user information remains on the clients computer.
 

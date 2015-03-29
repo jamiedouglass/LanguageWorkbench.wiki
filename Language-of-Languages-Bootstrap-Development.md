@@ -4,10 +4,6 @@ This is the LoLs Bootstrap Development stream. Here the basic core of LoLs is be
 To Be Done
 ----------
 * Implement story [[LoLs Bootstrap Federated Login|LoLs Bootstrap Federated Login Story]]
-* Design new version of OMeta JS by merging current version and CAT.
-* Create user documentation and tutorial for new version of OMeta JS.
-* Create unit tests for new OMeta JS.
-* Implement new OMeta JS.
 * Create "Getting Started" as loadable project with User Documentation.
 * Implement LET framework with Concept, Definition, Context, Pattern Parser, Pattern Generator.
 * Support Views and Languages with LET framework.

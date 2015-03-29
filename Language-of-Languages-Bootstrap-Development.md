@@ -1,7 +1,8 @@
 This is the LoLs Bootstrap Development stream. Here the basic core of LoLs is being developed.
 
-To Be Done
-----------
+Current Work
+***
+
 * Implement story [[LoLs Bootstrap Federated Login|LoLs Bootstrap Federated Login Story]]
 * Create "Getting Started" as loadable project with User Documentation.
 * Implement LET framework with Concept, Definition, Context, Pattern Parser, Pattern Generator.

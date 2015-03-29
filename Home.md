@@ -5,6 +5,7 @@ LoLs uses GitHub Issues to track work on the project. LoLs issues are organized 
 * [[LoLs Language Development Projects|LoLs Language Development Projects]]
 * [[LoLs Tool and Plugin Projects|LoLs Tool and Plugin Projects]]
 * [[Application Projects with LoLs|Application Projects with LoLs]]
+
 Work outside these categories includes project management & administration, infrastructure projects along with community development & events. Tasks are tagged as research that constitute orginal research questions rather than development or engineering work.
 
 We use [Coding Style Guidelines from googlecode.com](https://code.google.com/p/google-styleguide/) specifically:

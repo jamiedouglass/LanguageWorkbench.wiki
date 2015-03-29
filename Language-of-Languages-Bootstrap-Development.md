@@ -5,9 +5,6 @@ The workbench's central data structure is a Language Element Tree (LET) structur
 ***
 
 * Implement story [[LoLs Bootstrap Federated Login|LoLs Bootstrap Federated Login Story]]
-* Create "Getting Started" as loadable project with User Documentation.
-* Implement LET framework with Concept, Definition, Context, Pattern Parser, Pattern Generator.
-* Support Views and Languages with LET framework.
 
 ### Completed
 ***

@@ -1,4 +1,5 @@
 This is the LoLs Bootstrap Development stream. Here the basic core of LoLs is being developed.
+The workbench's central data structure is a Language Element Tree (LET) structure. A LET is a kind of Abstract Syntax Tree (AST). Each node of a LET is a Language Element (LE). An LE holds the concept and associated attributes along with any subtree children.
 
 ### Current Work
 ***

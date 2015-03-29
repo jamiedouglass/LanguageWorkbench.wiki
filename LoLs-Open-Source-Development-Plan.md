@@ -19,10 +19,10 @@ This area contains projects illustrating how LoLs is used. The users in this gro
 
 ### Languages
 This area contains projects to define languages for use in LoLs. Languages are any technical notation for which a syntax grammar can be defined. This user group includes the following:
-language designers who want to create a new programming or Domain Specific Language (DSL) language implementers who want to make an existing language such as C or Ruby available to LoLs users.
+language designers who want to create a new programming or Domain Specific Language (DSL) i.e. language implementers who want to make an existing language such as C or Ruby available to LoLs users.
 
-**Projects**
-* Contextual Attributed Translation (CAT) 
+**Potential Projects**
+* OMeta JS merged with Contextual Attributed Translation (CAT) 
 * Squeak and Pharo Smalltalk
 * Javascript
 * C Programming Language
@@ -35,7 +35,7 @@ language designers who want to create a new programming or Domain Specific Langu
 ### Tools and Add-ons
 This area contains projects to create development tools and add-ons for LoLs. These include tools for browsing, tracing, debugging, testing, cross-referencing, refactoring, change management, etc. The users in this area are usually focused on improving the LoLs development experience.
 
-**Projects**
+**Potential Projects**
 * Language Element Tree Explorer 
 * Language Browser
 * Concept Browser
@@ -47,15 +47,15 @@ This area contains projects to create development tools and add-ons for LoLs. Th
 ### Language of Languages Bootstrap
 This area contains projects for developing the LoLs Language Workbench. Collectively these projects create the initial language workbench Bootstrap. These include things such as the following:
 
-* Language Element Tree basic data structures to support Languages, Concepts, Definitions, Context, Representation Patterns and user expressions
+* Language Element Tree (LET) basic data structures to support Languages, Concepts, Definitions, Context, Representation Patterns and user expressions
 * Concept support for basic media forms such as text, graphics, diagrams, charts, etc.
 * Parsing with Shortcut parser engine
 * Definition dispatching and Context Checking
-* Projecting support
+* Projectional support
 * Basic projectional editing
 * Persistent storage with basic version identity
 
-**Projects**
+**Potential Projects**
 * Language Element Tree (LET)
 * Technical Language Media Forms
 * Shortcut Parser Engine

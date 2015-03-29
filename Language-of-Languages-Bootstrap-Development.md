@@ -1,5 +1,4 @@
 This is the LoLs Bootstrap Development stream. Here the basic core of LoLs is being developed.
-(last updated 3/26/15)
 
 To Be Done
 ----------

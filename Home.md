@@ -1,6 +1,8 @@
 # Welcome to the Language of Languages (LoLs) wiki!
 
-LoLs uses GitHub Issues to track work on projects. [[LoLs Open Source Development Plan|LoLs Open Source Development Plan]] LoLs issues are organized into categories:
+LoLs uses GitHub Issues to track work on projects. For an in depth discussion of [[LoLs Open Source Development Plan|LoLs Open Source Development Plan]]. 
+
+LoLs issues are organized into categories:
 * [[Language of Languages Bootstrap Development|Language of Languages Bootstrap Development]]
 * [[LoLs Language Development Projects|LoLs Language Development Projects]]
 * [[LoLs Tool and Plugin Projects|LoLs Tool and Plugin Projects]]

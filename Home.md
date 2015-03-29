@@ -1,4 +1,4 @@
-Welcome to the Language of Languages (LoLs) wiki!
+# Welcome to the Language of Languages (LoLs) wiki!
 
 All work is organized into four categories:
 * [[Language of Languages Bootstrap Development|Language of Languages Bootstrap Development]]
@@ -7,8 +7,6 @@ All work is organized into four categories:
 * [[Application Projects with LoLs|Application Projects with LoLs]]
 
 ### Note
-
-***
 ----
 * We use [Coding Style Guidelines from googlecode.com](https://code.google.com/p/google-styleguide/) specifically:
 * HTML/CSS   [HTML/CSS Google Style Guide from googlecode.com](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)

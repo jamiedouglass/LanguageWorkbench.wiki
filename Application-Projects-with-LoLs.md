@@ -1,0 +1,1 @@
+This is the LoLs Application Development stream. Here application using LoLs are being developed.

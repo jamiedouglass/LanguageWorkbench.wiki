@@ -2,6 +2,6 @@ This is the LoLs Language Development stream. Here languages for LoLs are being 
 
 Develop OMeta JS with merged features from Context-free Attributed Translation(CAT).
 * Design new version of OMeta JS by merging current version and CAT.
-* Create user documentation and tutorial for new version of OMeta JS.
-* Create unit tests for new OMeta JS.
+* Create [user documentation](https://github.com/jamiedouglass/LanguageOfLanguages/issues/10) and tutorial for new version of OMeta JS.
+* Create [unit tests](https://github.com/jamiedouglass/LanguageOfLanguages/issues/16) for new OMeta JS.
 * Implement new OMeta JS.

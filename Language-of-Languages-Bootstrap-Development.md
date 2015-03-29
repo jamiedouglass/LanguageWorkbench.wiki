@@ -1,6 +1,6 @@
 This is the LoLs Bootstrap Development stream. Here the basic core of LoLs is being developed.
 
-Current Work
+### Current Work
 ***
 
 * Implement story [[LoLs Bootstrap Federated Login|LoLs Bootstrap Federated Login Story]]

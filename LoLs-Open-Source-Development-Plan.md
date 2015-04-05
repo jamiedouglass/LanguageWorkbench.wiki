@@ -6,7 +6,7 @@ We are creating a Software as a Service Language Workbench which operates only o
 LoLs development consists of four parallel development areas. Each area targets a distinct user group with a list of separate development and research projects.
 
 ### Applications
-This area contains projects illustrating how LoLs is used. The users in this group span many professions including software developers, modelers, scientists and engineers. They use the predefined languages in LoLs to accomplish tasks such as translating between languages or integrating multi-languages.
+This area contains projects illustrating how LoLs is used. The users in this group span many professions including software developers, modelers, scientists and engineers. They use languages defined in LoLs to accomplish tasks such as translating between languages or integrating multi-languages.
 
 **Potential Projects**
 * Application Software Migration and Modernization

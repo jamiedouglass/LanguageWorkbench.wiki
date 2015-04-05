@@ -27,7 +27,7 @@ language designers who want to create a new programming or Domain Specific Langu
 * Javascript
 * C Programming Language
 * C++ Programming Language
-￼￼￼￼￼￼￼* Architecture Analysis and Design Language (AADL)
+* Architecture Analysis and Design Language (AADL)
 * Unified Modeling Language (UML)
 * System Modeling Language (SysML)
 * VHSIC Hardware Description Language (VHDL)

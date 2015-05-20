@@ -1,5 +1,7 @@
 # Welcome to the Language of Languages (LoLs) wiki!
 
+Language of Languages (LoLs) is a language workbench for quickly and easily implementing Domain Specific Languages (DSLs) to gain the 10x productivity improvement DSLs promise. LoLs creates interpreters and translators to other languages and integrates languages with different notations.
+
 LoLs uses GitHub Issues to track work on projects. For an in depth discussion of [[LoLs Open Source Development Plan|LoLs Open Source Development Plan]]. 
 
 LoLs issues are organized into categories:

@@ -1,18 +1,18 @@
 Start Contributing by talking about Language of Languages (LoLs)
-================================================================
+----------------------------------------------------------------
 
 Setup your Language of Languages (LoLs) clone
-=============================================
+---------------------------------------------
 
 Filing Issues
-=============
+-------------
 
 Developing Language of Languages (LoLs)
-=======================================
+---------------------------------------
 Determine which project category your interested to contribute.
 
 Creating a Pull Request
-=======================
+-----------------------
 
 The LoLs development model currently revolves around Pull Requests which are created through GitHub
 

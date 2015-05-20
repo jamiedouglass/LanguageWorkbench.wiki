@@ -1,5 +1,5 @@
-Start Contributing by talking about Language of Languages (LoLs)
-----------------------------------------------------------------
+Start by talking about Language of Languages (LoLs)
+---------------------------------------------------
 
 Setup your Language of Languages (LoLs) clone
 ---------------------------------------------

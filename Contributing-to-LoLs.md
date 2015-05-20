@@ -1,6 +1,13 @@
 Start by talking about Language of Languages (LoLs)
 ---------------------------------------------------
 
+* Talk to us on the [gitter.im room](https://gitter.im/languagesoflanguages)
+* Join our [Mailinglist/Google Group](http://groups.google.com/group/languagesoflanguages)
+* Follow [@LanguagesOfLanguages](https://twitter.com/LanguagesOfLanguages) on Twitter
+* Circle Languages Of Languages on [Google+](https://plus.google.com/)
+* Talk to us on [the #languagesoflanguages IRC channel](irc://irc.freenode.net/languagesoflanguages)
+
+
 Setup your Language of Languages (LoLs) clone
 ---------------------------------------------
 
@@ -26,4 +33,3 @@ The LoLs development model currently revolves around Pull Requests which are cre
 1. Make sure to reflection any changes in the Language of Languages documentation
 1. Push the changes to your fork on GitHub git push <your repo> <your branchname>
 1. Submit Pull Request (usually for the LanguageOfLanguages master branch)
-

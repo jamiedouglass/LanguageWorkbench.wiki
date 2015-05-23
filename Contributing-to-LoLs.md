@@ -17,8 +17,8 @@ There are several repositories for the Language of Languages project. They are a
 
 To get your clone for development, follow this list:
 
-1. Create a personal GitHub account and install a Git client, if you don't already have one
-1. Create a fork of the Language of Languages repository in which you are interested on GitHub
+1. Create a personal GitHub account and install a Git client
+1. Fork the Language of Languages repository in which you are interested
 1. Clone the fork to a local directory on your computer
 
 Now you should be able to start work on Language of Languages using a text editor and commit changes to your local disk directory.

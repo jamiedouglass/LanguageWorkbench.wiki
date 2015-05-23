@@ -50,7 +50,7 @@ Afterwards, report the issue on one of the following trackers:
 
 Developing Language of Languages (LoLs)
 ---------------------------------------
-Determine which project category your interested to contribute.
+Check out the [Language of Languages Wiki](https://github.com/jamiedouglass/LanguageOfLanguages/wiki) for more information about LoLs architecture and our development plans.
 
 Creating a Pull Request
 -----------------------

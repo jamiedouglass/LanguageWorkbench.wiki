@@ -46,7 +46,7 @@ Afterwards, report the issue on one of the following trackers:
 
 **TODO** add links to the pages
 * [LanguageOfLanguages Issues](https://github.com/jamiedouglass/LanguageOfLanguages/issues)
-* [LoLs Project Website](https://github.com/jamiedouglass/jamiedouglass.github.io/issues) Issues
+* [LoLs Project Website Issues](https://github.com/jamiedouglass/jamiedouglass.github.io/issues)
 
 Developing Language of Languages (LoLs)
 ---------------------------------------

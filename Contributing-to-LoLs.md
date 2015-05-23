@@ -16,6 +16,7 @@ There are several repositories for the Language of Languages project. They are a
 * jamiedouglass.github.io contains the project website for Language of Languages
 
 To get your clone for development, follow this list:
+
 1. Create a personal GitHub account and install a Git client, if you don't already have one
 1. Create a fork of the Language of Languages repository in which you are interested on GitHub
 1. Clone the fork to a local directory on your computer

@@ -25,6 +25,29 @@ Now you should be able to start work on Language of Languages using a text edito
 Filing Issues
 -------------
 
+If you think Language of Languages works differently than you expected, you can start by asking on our gitter room, IRC or the Mailinglist.
+Please make sure that you have first checked the following guides:
+
+**TODO** add links to the pages
+* Getting Started
+* Writing My First Application
+* How To Load Amber
+* LoLs FAQ
+
+If the issue can not be resolved you should file an issue on the tracker for the respective GitHub repository.
+
+Before reporting an issue, try to reduce the issue to the bare minimum required to reproduce it.
+This allows us to track down and fix the issue in an easier and faster way.
+
+Additionally, you should give us enough information to reproduce the issue.
+Therefore, include versions of your OS, and LoLs as well as sample code.
+If you don't list the exact steps required to reproduce the issue we won't be able to fix it.
+
+Afterwards, report the issue on one of the following trackers:
+
+**TODO** add links to the pages
+* LanguageOfLanguages Issues
+
 Developing Language of Languages (LoLs)
 ---------------------------------------
 Determine which project category your interested to contribute.

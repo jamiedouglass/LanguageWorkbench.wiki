@@ -45,7 +45,8 @@ If you don't list the exact steps required to reproduce the issue we won't be ab
 Afterwards, report the issue on one of the following trackers:
 
 **TODO** add links to the pages
-* LanguageOfLanguages Issues
+* [LanguageOfLanguages Issues](https://github.com/jamiedouglass/LanguageOfLanguages/issues)
+* [LoLs Project Website](https://github.com/jamiedouglass/jamiedouglass.github.io/issues) Issues
 
 Developing Language of Languages (LoLs)
 ---------------------------------------

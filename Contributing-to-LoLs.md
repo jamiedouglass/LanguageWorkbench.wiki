@@ -31,7 +31,6 @@ Please make sure that you have first checked the following guides:
 **TODO** add links to the pages
 * Getting Started
 * Writing My First Application
-* How To Load Amber
 * LoLs FAQ
 
 If the issue can not be resolved you should file an issue on the tracker for the respective GitHub repository.

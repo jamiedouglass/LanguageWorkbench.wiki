@@ -4,7 +4,7 @@ Start by talking about Language of Languages (LoLs)
 * Talk to us on the [![Join the chat at https://gitter.im/jamiedouglass/LanguageOfLanguages](https://badges.gitter.im/Join%20Chat.svg)](https://gitter.im/jamiedouglass/LanguageOfLanguages?utm_source=badge&utm_medium=badge&utm_campaign=pr-badge&utm_content=badge)
 * Join our [Mailinglist/Google Group](http://groups.google.com/group/languagesoflanguages)
 * Follow [@LanguagesOfLanguages](https://twitter.com/LanguagesOfLanguages) on Twitter
-* Circle Languages Of Languages on [Google+](https://plus.google.com/)
+* Join our [Google+ Language of Languages Circle](https://plus.google.com/u/0/stream/circles/pef429670e33131a) 
 * Talk to us on our [#languagesoflanguages](irc://irc.freenode.net/languagesoflanguages) IRC channel
 
 

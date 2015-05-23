@@ -11,6 +11,17 @@ Start by talking about Language of Languages (LoLs)
 Setup your Language of Languages (LoLs) clone
 ---------------------------------------------
 
+There are several repositories for the Language of Languages project. They are as follows:
+* LanguageOfLanguages contains the workbench web page and javascript software.
+* jamiedouglass.github.io contains the project website for Language of Languages
+
+To get your clone for development, follow this list:
+1. Create a personal GitHub account and install a Git client, if you don't already have one
+1. Create a fork of the Language of Languages repository in which you are interested on GitHub
+1. Clone the fork to a local directory on your computer
+
+Now you should be able to start work on Language of Languages using a text editor and commit changes to your local disk directory.
+
 Filing Issues
 -------------
 

@@ -5,7 +5,7 @@ Start by talking about Language of Languages (LoLs)
 * Join our [Mailinglist/Google Group](http://groups.google.com/group/languagesoflanguages)
 * Follow [@LanguagesOfLanguages](https://twitter.com/LanguagesOfLanguages) on Twitter
 * Circle Languages Of Languages on [Google+](https://plus.google.com/)
-* Talk to us on [the #languagesoflanguages IRC channel](irc://irc.freenode.net/languagesoflanguages)
+* Talk to us on our [#languagesoflanguages](irc://irc.freenode.net/languagesoflanguages) IRC channel
 
 
 Setup your Language of Languages (LoLs) clone

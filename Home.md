@@ -12,6 +12,8 @@ LoLs issues are organized into categories:
 
 Work outside these categories includes project management & administration, infrastructure projects along with community development & events. Tasks are tagged as research that constitute orginal research questions rather than development or engineering work.
 
+To learn how to [[contribute to LoLs|Contributing-to-LoLs]]
+
 We use [Coding Style Guidelines from googlecode.com](https://code.google.com/p/google-styleguide/) specifically:
 * HTML/CSS   [HTML/CSS Google Style Guide from googlecode.com](http://google-styleguide.googlecode.com/svn/trunk/htmlcssguide.xml)
 * Javascript [Javascript Google Style Guide from googlecode.com](http://google-styleguide.googlecode.com/svn/trunk/javascriptguide.xml)

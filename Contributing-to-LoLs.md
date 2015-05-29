@@ -74,8 +74,7 @@ All contributions accepted by Research on Knowing, LLC for the Language of Langu
 Contributors retain the copyright for the work they contribute while licensing us to use their contributions. 
 
 * If you are an individual contributor, please submit the [Individual Agreement](https://jamiedouglass.github.io/contribute/LoLsContributorAgreement.html)
-* If you are a legal entity such as a company,please submit the 
-  [Entity  Agreement](http://www.languageoflanguages/contribute/LoLsEntityContributorAgreement.html)
+* If you are a legal entity such as a company,please submit the [Entity  Agreement](https://jamiedouglass.github.io/contribute/LoLsEntityContributorAgreement.html)
 
 The agreements must be signed and emailed to the following: andi (at) ResearchOnKnowing (dot) com.
 

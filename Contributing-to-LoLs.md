@@ -76,7 +76,8 @@ Contributors retain the copyright for the work they contribute while licensing u
 * If you are an individual contributor, please submit the [Individual Agreement](https://jamiedouglass.github.io/contribute/LoLsContributorAgreement.html)
 * If you are a legal entity such as a company,please submit the [Entity  Agreement](https://jamiedouglass.github.io/contribute/LoLsEntityContributorAgreement.html)
 
-The agreements must be signed and emailed to the following: andi (at) ResearchOnKnowing (dot) com.
+The agreements must be signed and emailed to the following:   
+contributor@ResearchOnKnowing.com
 
 What if your including work from other Open Source Software projects in your contribution? 
 If you don't own the copyright for everything in your contributing, you must include the license as a part of your contribution. Make sure to explain what code is covered by which license.

@@ -70,7 +70,7 @@ The LoLs development model currently revolves around Pull Requests which are cre
 
 Submit Contributors Agreement
 -----------------------------
-All contributions accepted by Research on Knowing, LLC for the Language of Languages (LoLs) project are licensed using either the Harmony Individual License Agreement or the Harmony Entity License Agreement.
+All contributions accepted by Research on Knowing for the Language of Languages (LoLs) project are licensed using either the Harmony Individual License Agreement or the Harmony Entity License Agreement.
 Contributors retain the copyright for the work they contribute while licensing us to use their contributions. 
 
 * If you are an individual contributor, please submit the [Individual Agreement](https://jamiedouglass.github.io/contribute/LoLsContributorAgreement.html)
@@ -79,5 +79,5 @@ Contributors retain the copyright for the work they contribute while licensing u
 The agreements must be signed and emailed to the following:   
 contributor@ResearchOnKnowing.com
 
-What if your including work from other Open Source Software projects in your contribution? 
-If you don't own the copyright for everything in your contributing, you must include the license as a part of your contribution. Make sure to explain what code is covered by which license.
+What if you including work from other Open Source Software projects in your contribution? 
+If you don't own the copyright for everything in your contributing, you must include the license as a part of your contribution. Make sure to explain what code is covered by each license.
